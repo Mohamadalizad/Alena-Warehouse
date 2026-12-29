@@ -1,0 +1,282 @@
+.topbar {
+    height: 70px;
+    background: #fff;
+    border-bottom: 1px solid #e7ebf2;
+    display: flex;
+    align-items: center
+}
+
+.top-inner {
+    width: min(1080px, calc(100% - 36px));
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.brand {
+    font-weight: 800;
+    display: flex;
+    gap: 10px;
+    align-items: center
+}
+
+.brand-icon {
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 12px;
+    padding: 7px;
+    font-size: 22px
+}
+
+.brand small {
+    display: block;
+    color: #68758a;
+    font-size: 11px;
+    font-weight: 400;
+    margin-top: -4px
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #68758a;
+    font-size: 13px
+}
+
+.avatar {
+    background: #dbeafe;
+    color: #1d4ed8;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    font-weight: 800
+}
+
+main {
+    width: min(1000px, calc(100% - 36px));
+    margin: 38px auto 60px
+}
+
+.welcome {
+    text-align: center;
+    background: #fff;
+    border: 1px solid #e7ebf2;
+    border-radius: 23px;
+    padding: 32px 20px;
+    box-shadow: 0 12px 35px #1a2e540d
+}
+
+.welcome-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 20px;
+    background: #eff6ff;
+    color: #2563eb;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 12px;
+    font-size: 32px
+}
+
+h1 {
+    font-size: clamp(22px, 4vw, 29px);
+    margin: 0 0 5px;
+    font-weight: 800
+}
+
+.welcome p {
+    color: #68758a;
+    font-size: 14px;
+    margin: 0 auto;
+    max-width: 600px
+}
+
+.cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #2563eb;
+    color: #fff;
+    width: min(390px, 100%);
+    min-height: 58px;
+    margin: 23px auto 0;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: 800;
+    box-shadow: 0 9px 20px #2563eb38
+}
+
+.guide {
+    margin-top: 32px
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 12px;
+    margin-bottom: 16px
+}
+
+h2 {
+    font-size: 20px;
+    margin: 0;
+    font-weight: 800
+}
+
+.section-head p {
+    font-size: 13px;
+    color: #68758a;
+    margin: 3px 0 0
+}
+
+.tag {
+    font-size: 11px;
+    color: #1d4ed8;
+    background: #eaf2ff;
+    border-radius: 30px;
+    padding: 5px 12px;
+    white-space: nowrap
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #e7ebf2;
+    border-radius: 17px;
+    padding: 20px;
+    box-shadow: 0 7px 22px #1a2e5408
+}
+
+.card-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    flex: 0 0 45px;
+    border-radius: 14px;
+    background: #eff6ff;
+    color: #2563eb;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    font-weight: 700
+}
+
+h3 {
+    font-size: 15px;
+    margin: 0;
+    font-weight: 800
+}
+
+.card p {
+    font-size: 12px;
+    color: #59667a;
+    line-height: 2.05;
+    margin: 0
+}
+
+strong {
+    font-weight: 800;
+    color: #1e293b
+}
+
+.result {
+    margin-top: 12px;
+    padding: 10px 12px;
+    background: #eff5ff;
+    border-radius: 11px;
+    color: #2453a6;
+    font-size: 11px;
+    line-height: 1.9
+}
+
+.result b {
+    color: #1d4ed8
+}
+
+.help {
+    margin-top: 18px;
+    padding: 17px 20px;
+    border-radius: 16px;
+    background: #edf4ff;
+    border: 1px solid #dbe8ff;
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.help-icon {
+    background: #fff;
+    color: #2563eb;
+    border-radius: 12px;
+    padding: 8px;
+    font-size: 20px
+}
+
+.help h4 {
+    margin: 0;
+    font-size: 14px
+}
+
+.help p {
+    margin: 2px 0 0;
+    font-size: 12px;
+    color: #68758a
+}
+
+footer {
+    text-align: center;
+    color: #98a2b3;
+    font-size: 11px;
+    margin-top: 28px
+}
+
+@media(max-width:720px) {
+    .grid {
+        grid-template-columns: 1fr
+    }
+}
+
+@media(max-width:600px) {
+    main {
+        margin-top: 22px;
+        width: calc(100% - 26px)
+    }
+
+    .top-inner {
+        width: calc(100% - 26px)
+    }
+
+    .welcome {
+        padding: 25px 16px
+    }
+
+    .section-head {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .user span {
+        display: none
+    }
+
+    .card {
+        padding: 17px
+    }
+}

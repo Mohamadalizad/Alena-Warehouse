@@ -1,0 +1,18 @@
+    <header class="topbar" dir="rtl">
+        <div class="top-inner">
+            <div class="brand">
+                <div class="brand-icon">      
+                    <i class="bi bi-box-seam"></i>
+                </div>
+                <div>سامانه انبارداری ناب<small>مدیریت هوشمند موجودی کالا</small></div>
+            </div>
+            <div class="user"><span dir="rtl">کاربر {{ request.user.username }} عزیز</span>
+                <div class="avatar">
+                    {{ request.user.username|slice:":2"|upper }}
+                </div>
+                <a href="{% url 'account:logout' %}" class="btn-icon text-decoration-none" title="خروج">
+                    <i class="bi bi-box-arrow-left"></i>
+                </a>
+            </div>
+        </div>
+    </header>

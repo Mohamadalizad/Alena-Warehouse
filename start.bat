@@ -226,9 +226,9 @@ REM ==========================================
 REM IMPORTANT:
 REM Change these credentials before deployment.
 
-set "DJANGO_SUPERUSER_USERNAME=ahmadi"
-set "DJANGO_SUPERUSER_EMAIL=ahmadi@gmail.com"
-set "DJANGO_SUPERUSER_PASSWORD=ahmadi"
+set "DJANGO_SUPERUSER_USERNAME=admin"
+set "DJANGO_SUPERUSER_EMAIL=admin@gmail.com"
+set "DJANGO_SUPERUSER_PASSWORD=admin"
 
 "%PYTHON_EXE%" manage.py shell -c "import os; from django.contrib.auth import get_user_model; from django.core.management import call_command; U=get_user_model(); field=U.USERNAME_FIELD; username=os.environ.get('DJANGO_SUPERUSER_'+field.upper(), os.environ.get('DJANGO_SUPERUSER_USERNAME')); user=U.objects.filter(**{field:username}).first(); print('Administrator already exists. Skipping.' if user and user.is_superuser else 'ERROR: Username exists but is not a superuser.' if user else 'Creating administrator...'); call_command('createsuperuser', interactive=False) if not user else None;"
 
